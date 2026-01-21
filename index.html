@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Historia de la Inteligencia Artificial</title>
+
+    <!-- =========================
+         ESTILOS CSS INTEGRADOS
+         ========================= -->
+    <style>
+        /* Reset básico para evitar estilos raros del navegador */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        /* Fondo general de la página */
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+            padding: 40px 20px;
+        }
+
+        /* Título principal */
+        h1 {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5em;
+        }
+
+        /* Contenedor principal de la línea de tiempo */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* Línea vertical central */
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: #00e5ff;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        /* Cada evento de la línea de tiempo */
+        .event {
+            padding: 20px 30px;
+            position: relative;
+            width: 50%;
+        }
+
+        /* Eventos del lado izquierdo */
+        .left {
+            left: 0;
+        }
+
+        /* Eventos del lado derecho */
+        .right {
+            left: 50%;
+        }
+
+        /* Círculo en la línea central */
+        .event::before {
+            content: '';
+            position: absolute;
+            top: 30px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background-color: #00e5ff;
+            z-index: 1;
+        }
+
+        .left::before {
+            right: -9px;
+        }
+
+        .right::before {
+            left: -9px;
+        }
+
+        /* Tarjeta de contenido */
+        .card {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        /* Efecto interactivo al pasar el mouse */
+        .card:hover {
+            transform: scale(1.05);
+            background-color: rgba(0, 229, 255, 0.2);
+        }
+
+        /* Títulos de cada hito */
+        .card h2 {
+            margin-bottom: 10px;
+            color: #00e5ff;
+        }
+
+        /* Texto de las tarjetas */
+        .card p {
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        /* Adaptación para pantallas pequeñas (móviles) */
+        @media screen and (max-width: 768px) {
+            .timeline::after {
+                left: 20px;
+            }
+
+            .event {
+                width: 100%;
+                padding-left: 60px;
+                padding-right: 25px;
+            }
+
+            .right {
+                left: 0;
+            }
+
+            .event::before {
+                left: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         CONTENIDO HTML
+         ========================= -->
+
+    <h1>📜 Historia de la Inteligencia Artificial</h1>
+
+    <div class="timeline">
+
+        <!-- 1. Sueño de Turing -->
+        <div class="event left">
+            <div class="card">
+                <h2>🧠 1950s – El Sueño de Turing</h2>
+                <p>
+                    Alan Turing formuló la pregunta “¿Pueden las máquinas pensar?” y propuso
+                    el Test de Turing en 1950 como una forma práctica de evaluar la inteligencia
+                    de una máquina. Este trabajo es uno de los primeros fundamentos teóricos
+                    de la Inteligencia Artificial.
+                </p>
+            </div>
+        </div>
+
+        <!-- 2. Bautismo de la IA -->
+        <div class="event right">
+            <div class="card">
+                <h2>🤖 1956 – Nace la IA</h2>
+                <p>
+                    En la Conferencia de Dartmouth de 1956, organizada por John McCarthy,
+                    Marvin Minsky y otros científicos, se formalizó el campo de la
+                    Inteligencia Artificial como disciplina científica.
+                </p>
+            </div>
+        </div>
+
+        <!-- 3. Primer invierno -->
+        <div class="event left">
+            <div class="card">
+                <h2>❄️ 1974–1980 – Primer Invierno de la IA</h2>
+                <p>
+                    Las expectativas exageradas y los resultados limitados provocaron una
+                    fuerte reducción en la financiación y el interés por la IA.
+                </p>
+            </div>
+        </div>
+
+        <!-- 4. Segundo invierno -->
+        <div class="event right">
+            <div class="card">
+                <h2>❄️ 1987–1993 – Segundo Invierno de la IA</h2>
+                <p>
+                    El declive de los sistemas expertos y el colapso del hardware especializado
+                    causaron una nueva caída en la inversión y desarrollo de la IA.
+                </p>
+            </div>
+        </div>
+
+        <!-- 5. Deep Blue -->
+        <div class="event left">
+            <div class="card">
+                <h2>♟️ 1997 – Deep Blue</h2>
+                <p>
+                    La supercomputadora Deep Blue de IBM derrotó al campeón mundial de ajedrez
+                    Garry Kasparov, demostrando que una máquina podía superar a un humano en
+                    una tarea compleja.
+                </p>
+            </div>
+        </div>
+
+        <!-- 6. ImageNet -->
+        <div class="event right">
+            <div class="card">
+                <h2>🖼️ 2009–2012 – ImageNet y Deep Learning</h2>
+                <p>
+                    La base de datos ImageNet permitió entrenar redes neuronales profundas.
+                    En 2012, AlexNet revolucionó el reconocimiento de imágenes y marcó
+                    el inicio del auge moderno del aprendizaje profundo.
+                </p>
+            </div>
+        </div>
+
+        <!-- 7. ChatGPT -->
+        <div class="event left">
+            <div class="card">
+                <h2>🗣️ 2022 – ChatGPT</h2>
+                <p>
+                    El lanzamiento público de ChatGPT por OpenAI el 30 de noviembre de 2022
+                    acercó la IA generativa a millones de personas y cambió la forma en que
+                    interactuamos con la tecnología.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
